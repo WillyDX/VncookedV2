@@ -1,0 +1,1 @@
+I had been making a JS game engine for a while, but the more I thought of it the more the architecture worried me, how would I handle cloning objects? What about object pooling? Was the network fast enoug? So I started over, this time basing myself off Roblox's architecture, and I think it turned out pretty well 
